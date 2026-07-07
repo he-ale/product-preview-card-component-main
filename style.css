@@ -82,7 +82,9 @@
 }
 .title{
     line-height: 1;
-    color: var(--Green-700);
+    color: var(--Black);
+    font-family: var(--Fraunces);
+    font-size: 2rem;
     font-weight: 700;
 }
 .description{

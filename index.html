@@ -8,29 +8,47 @@
   
   <title>Frontend Mentor | Product preview card component</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  Perfume
+  <main class="page">
+    <div class="main-card">
+      <div class="content content-image">
+        <picture>
+          <source 
+            media="(min-width:426px)"
+            srcset="./images/image-product-desktop.jpg"
+          >
+          <img 
+            src="./images/image-product-mobile.jpg"
+            alt="Perfume Gabrielle Essence Eau De Parfum"
+          >
+        </picture>
+      </div>
+      <div class="content content-info">
+        <span class="category">Perfume</span>
+        
+        <h1 class="title">Gabrielle Essence Eau De Parfum</h1>
 
-  Gabrielle Essence Eau De Parfum
+        <div class="description">
+          <p>
+            A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House of CHANEL.
+          </p>
+        </div>
 
-  A floral, solar and voluptuous interpretation composed by Olivier Polge, 
-  Perfumer-Creator for the House of CHANEL.
-
-  $149.99
-  $169.99
-
-  Add to Cart
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
+        <h2 class="price">
+          $149.99
+          <span class="old-price">
+            $169.99
+          </span>
+        </h2>
+        <button class="add">
+          <img src="images/icon-cart.svg" alt="Icono" class="btn-icon">
+          <span>Add to Cart</span>
+        </button>
+      </div>
+    </div>
+  </main>
 </body>
 </html>

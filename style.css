@@ -1,0 +1,169 @@
+/* Montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..700;1,100..700&display=swap');
+/* Fraunces */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,700;1,700&display=swap');
+
+/* 
+    Variables
+*/
+:root{
+    --Font-size: 14px;
+    --Green-500: hsl(158, 36%, 37%);
+    --Green-700: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+    --Custom-border: .625rem;
+    --Montserrat:  "Montserrat", sans-serif;
+    --Fraunces: "Fraunces", serif;
+}
+
+/* 
+    Reset CSS
+*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: var(--Montserrat);
+}
+
+/* 
+    Main page
+*/
+.page{
+    width: 100vw;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Cream);
+}
+
+/* 
+    Movile first
+*/
+.main-card{
+    width: 21.4rem;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: var(--Custom-border);
+}
+
+.content{
+    width: 21.4rem;
+    height: auto;
+}
+.content-image{
+    border-radius: var(--Custom-border) var(--Custom-border) 0 0 ;
+}
+.content-image img{
+    width: 100%;
+    height: 100%;
+    border-radius: var(--Custom-border) var(--Custom-border) 0 0 ;
+}
+.content-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 0 0 var(--Custom-border) var(--Custom-border);
+    background-color: var(--White);
+    padding: .875rem 2rem;
+    line-height: 1;
+    font-size: var(--Font-size);
+}
+.category{
+    text-transform: uppercase;
+    line-height: 3;
+    letter-spacing: 5px;
+    font-size: .85em;
+    color: var(--Green-500);
+}
+.title{
+    line-height: 1;
+    color: var(--Green-700);
+    font-weight: 700;
+}
+.description{
+    padding: 1rem 0 .5rem 0;
+    line-height: 1.7;
+    color: var(--Grey);
+    font-size: 1em;
+}
+.price{
+    font-size: 2rem;
+    display: inline-flex;  
+    align-items: center;
+    gap: 10px; 
+    padding: .5rem 0 1rem 0;
+    color: var(--Green-500);
+}
+.old-price{
+    font-size: .8125rem;
+    text-decoration-line: line-through;
+}
+.add{
+    height: 3rem;
+    width: 100%;
+    font-weight: 700;
+    background-color: var(--Green-500);
+    border-radius: .5rem;
+    border: 0;
+    color: var(--White);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+}
+.add:hover{
+    background-color: var(--Green-700);
+    color: var(--White);
+}
+
+/* 
+Desktop
+*/
+@media (min-width: 426px) {
+    .page{
+        height: 100vh;
+    }
+
+    .main-card{
+        width: 37.5rem;
+        height: 28.125rem;
+        border-radius: var(--Custom-border);
+    } 
+    
+    .content{
+        width: 18.75rem;
+        height: 28.125rem;
+    }
+    .content-image{
+        border-radius: var(--Custom-border) 0 0 var(--Custom-border);
+    }
+    .content-info{
+        border-radius: 0 var(--Custom-border) var(--Custom-border) 0;
+        padding: .875rem 2rem;
+    }
+    .content-image img{
+        height: 100%;
+        width: 100%;
+        border-radius:  var(--Custom-border) 0 0 var(--Custom-border);
+    }
+}
+
+/* 
+    Super Small
+*/
+@media (max-width: 320px) {
+    .main-card{
+        width: 18.75rem;
+    } 
+    .content{
+        width: 18.75rem;
+    }
+    .content-info{
+        padding: .875rem;
+    }
+}
